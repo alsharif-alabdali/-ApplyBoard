@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+backend/_dev.db
+backend/.env
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Env files (keep .env.example tracked)
+.env
+*.env
+!*.env.example
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
